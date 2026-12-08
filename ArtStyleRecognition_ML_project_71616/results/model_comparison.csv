@@ -1,0 +1,4 @@
+Model,Accuracy,Parameters,Size (MB),Latency (ms)
+Teacher CNN,39.99,2193226,8.37,2.12
+Pruned CNN,40.05,2193226,8.37,3.1
+Student CNN,38.99,549290,2.1,0.84

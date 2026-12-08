@@ -1,0 +1,2 @@
+model,accuracy,parameters,sparsity
+Pruned CNN,40.05,2193226,49.98882924057986
