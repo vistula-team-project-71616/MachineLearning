@@ -1,0 +1,12 @@
+8-bit:
+Per-tensor MSE: 0.00000162
+Per-channel MSE: 0.00000079
+
+4-bit:
+Per-tensor MSE: 0.00045270
+Per-channel MSE: 0.00031569
+
+2-bit:
+Per-tensor MSE: 0.03111764
+Per-channel MSE: 0.01588500
+

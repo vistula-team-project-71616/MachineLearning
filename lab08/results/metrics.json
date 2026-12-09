@@ -1,0 +1,14 @@
+{
+    "dataset": "Fashion-MNIST",
+    "model": "CNN",
+    "epochs": 5,
+    "batch_size": 128,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "device": "CPU",
+    "baseline": {
+        "accuracy": 0.9046,
+        "size_kb": 811.64,
+        "latency_ms": 0.4451
+    }
+}
