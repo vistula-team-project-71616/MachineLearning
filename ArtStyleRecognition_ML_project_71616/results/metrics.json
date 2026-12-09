@@ -1,0 +1,11 @@
+{
+    "project": "Lightweight AI-Based Art Style Recognition",
+    "dataset": "ArtBench-10",
+    "model": "Baseline CNN",
+    "classes": 10,
+    "epochs": 5,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "accuracy": 39.99,
+    "parameters": 2193226
+}
