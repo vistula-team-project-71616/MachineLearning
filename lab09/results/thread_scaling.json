@@ -1,0 +1,26 @@
+[
+    {
+        "threads": 1,
+        "latency_ms": 7.875300005252939,
+        "speedup": 1.0,
+        "ideal_speedup": 1
+    },
+    {
+        "threads": 2,
+        "latency_ms": 6.4142999981413595,
+        "speedup": 1.227772322394482,
+        "ideal_speedup": 2
+    },
+    {
+        "threads": 4,
+        "latency_ms": 4.46630000078585,
+        "speedup": 1.763271612714612,
+        "ideal_speedup": 4
+    },
+    {
+        "threads": 8,
+        "latency_ms": 3.144100002828054,
+        "speedup": 2.5047867428419153,
+        "ideal_speedup": 8
+    }
+]
